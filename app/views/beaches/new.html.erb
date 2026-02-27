@@ -1,0 +1,11 @@
+<% content_for :title, "New beach" %>
+
+<h1>New beach</h1>
+
+<%= render "form", beach: @beach %>
+
+<br>
+
+<div>
+  <%= link_to "Back to beaches", beaches_path %>
+</div>

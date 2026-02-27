@@ -1,0 +1,12 @@
+<% content_for :title, "Editing beach" %>
+
+<h1>Editing beach</h1>
+
+<%= render "form", beach: @beach %>
+
+<br>
+
+<div>
+  <%= link_to "Show this beach", @beach %> |
+  <%= link_to "Back to beaches", beaches_path %>
+</div>
