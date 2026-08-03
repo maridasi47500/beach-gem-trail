@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  city_departure_id: MyString
+  city_arrival_id: MyString
+  name: MyString
+
+two:
+  city_departure_id: MyString
+  city_arrival_id: MyString
+  name: MyString

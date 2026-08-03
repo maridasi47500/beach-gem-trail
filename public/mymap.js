@@ -98,8 +98,8 @@ return false;
 
 
    function onMapClick(e) {
-           var mylat = document.getElementById("lat");
-           var mylon = document.getElementById("lon");
+           var mylat = document.getElementById("beach_lat");
+           var mylon = document.getElementById("beach_lon");
 	   if (document.getElementById("lat") && document.getElementById("lon")){
 	       popup
 	           .setLatLng(e.latlng)
